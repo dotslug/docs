@@ -30,6 +30,7 @@
 | Brand & Press Kit | <https://dotslug.com/brand> |
 | Agent Discovery Docs | <https://dotslug.com/llms.txt> · <https://dotslug.com/skill.md> · <https://dotslug.com/auth.md> |
 | MIT CLI & MCP Kit | [dotslug/dotslug](https://github.com/dotslug/dotslug) · [Official MCP Registry (`io.github.dotslug/dotslug`)](https://registry.modelcontextprotocol.io/v0/servers?search=dotslug) |
+| Open Pricing Dataset (CC BY 4.0) | [dotslug/registrar-pricing](https://github.com/dotslug/registrar-pricing) (30 TLDs × 7 registrars, weekly JSON/CSV snapshots) |
 | Changelog | [CHANGELOG.md](CHANGELOG.md) |
 
 ## Docs in this repo
