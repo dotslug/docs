@@ -29,6 +29,7 @@
 | Prepaid Credit Packs | <https://dotslug.com/pricing> |
 | Brand & Press Kit | <https://dotslug.com/brand> |
 | Agent Discovery Docs | <https://dotslug.com/llms.txt> · <https://dotslug.com/skill.md> · <https://dotslug.com/auth.md> |
+| MIT CLI & MCP Kit | [dotslug/dotslug](https://github.com/dotslug/dotslug) · [Official MCP Registry (`io.github.dotslug/dotslug`)](https://registry.modelcontextprotocol.io/v0/servers?search=dotslug) |
 | Changelog | [CHANGELOG.md](CHANGELOG.md) |
 
 ## Docs in this repo

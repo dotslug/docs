@@ -102,3 +102,5 @@ All four tools are read-only, idempotent, and return typed JSON with honest 3-st
 - Authentication & Quotas: <https://dotslug.com/auth.md>
 - MCP Server Card: <https://dotslug.com/.well-known/mcp/server-card.json>
 - OpenAPI 3.1 Spec: <https://dotslug.com/openapi.json>
+- MIT CLI, Skill & Templates Repo: <https://github.com/dotslug/dotslug>
+- Official MCP Registry (`io.github.dotslug/dotslug`): <https://registry.modelcontextprotocol.io/v0/servers?search=dotslug>
